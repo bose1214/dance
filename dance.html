@@ -1,0 +1,38 @@
+<html>
+    <head>
+        <style>
+            body{
+                background-color:rgb(228, 222, 222);
+                display:flex;
+                font-size: 60px;
+                justify-content:center;
+                align-items: center;
+                height: 100vh;
+            }
+            .dancer{
+                animation: dance 0.8s infinite ease-in-out;
+                transform-origin: bottom center;
+            }
+            @keyframes dance{
+                0%{
+                    transform: rotate(-20deg);
+                    translate: (0);
+                }
+            100%{
+                -o-transform: rotate(20deg) translate(-10px);
+            }
+        }
+            
+        </style>
+    </head>
+    <body>
+        <div class="dancer">
+            <p>&#8594</p>
+            <p>&#9829</p>
+            <p>&#9829</p>
+            <p>&#9829</p>
+            <p>&#9829</p>
+
+        </div>
+        </body>
+</html>
